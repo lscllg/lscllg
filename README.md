@@ -15,7 +15,7 @@ Estudante de **Engenharia de Controle e Automação** no IFSP Suzano (formatura 
 ## Fora do GitHub
 
 - ☀️ **Projeto de extensão em energias renováveis**: dimensionamento e construção de uma árvore solar (equipe elétrica e relatórios)
-- 🔬 **Iniciação científica** (bolsa Embrapii): avaliação técnico-econômica de produtos da lichia
+- 🔬 **Iniciação científica** (bolsa Embrapii): avaliação técnico-econômica do processo produtivo de uma empresa parceira
 - ⚙️ **Curso de CLP** (SENAI, 60 h), em andamento
 
 ## Ferramentas
