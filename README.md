@@ -1,6 +1,6 @@
 # Oi, eu sou a Luísa 👋
 
-Estudante de **Engenharia de Controle e Automação** no IFSP Suzano (formatura prevista em 2028). Gosto de automatizar e otimizar processos, seja numa linha de produção, seja na minha rotina de estudos.
+Estudante de **Engenharia de Controle e Automação** no Instituto Federal de São Paulo. Gosto de automatizar e otimizar processos, seja numa linha de produção, seja na minha rotina de estudos.
 
 🔎 **Procurando estágio** em dados na indústria, automação de chão de fábrica ou Dados/BI (São Paulo, Suzano/Mogi ou remoto).
 
